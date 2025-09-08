@@ -1,0 +1,8 @@
+POST http://localhost:4004/odata/v4/custom-email-my-srv/emailsMySrv
+Content-Type: application/json
+
+{
+    "subject" :"test",
+    "email": "sanket.jain88@gmail.com",
+    "status": "ACTIVE"
+}
